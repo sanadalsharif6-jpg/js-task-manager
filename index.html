@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Advanced Task Manager</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <section class="hero">
+      <h1>Advanced Task Manager</h1>
+      <p>Organize tasks by priority, deadline, and status.</p>
+    </section>
+
+    <section class="panel">
+      <form id="taskForm">
+        <input id="titleInput" type="text" placeholder="Task title" required />
+        <select id="priorityInput">
+          <option value="Low">Low</option>
+          <option value="Medium" selected>Medium</option>
+          <option value="High">High</option>
+        </select>
+        <input id="dateInput" type="date" required />
+        <button type="submit">Add Task</button>
+      </form>
+
+      <div class="toolbar">
+        <input id="searchInput" type="text" placeholder="Search tasks..." />
+        <select id="filterInput">
+          <option value="all">All</option>
+          <option value="active">Active</option>
+          <option value="completed">Completed</option>
+        </select>
+        <button id="clearCompletedBtn">Clear Completed</button>
+      </div>
+    </section>
+
+    <section class="stats">
+      <div>Total: <strong id="totalCount">0</strong></div>
+      <div>Completed: <strong id="completedCount">0</strong></div>
+      <div>Active: <strong id="activeCount">0</strong></div>
+    </section>
+
+    <ul id="taskList" class="task-list"></ul>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
